@@ -1,0 +1,16 @@
+# Personal configs & secrets
+RT2870STA.dat
+*.local.sh
+
+# Large firmware dumps & APKs
+*.img
+*.img.gz
+*.bin
+*.apk
+*.tar.gz
+*.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/

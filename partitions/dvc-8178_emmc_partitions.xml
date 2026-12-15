@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="GB2312" ?>
+<Partition_Info ProgrammerFile="">
+<Part Sel="0" PartitionName="fastboot" FlashType="emmc" FileSystem="none" Start="0M" Length="1M" SelectFile=""/>
+<Part Sel="0" PartitionName="bootargs" FlashType="emmc" FileSystem="none" Start="1M" Length="1M" SelectFile=""/>
+<Part Sel="0" PartitionName="recovery" FlashType="emmc" FileSystem="none" Start="2M" Length="10M" SelectFile=""/>
+<Part Sel="0" PartitionName="deviceinfo" FlashType="emmc" FileSystem="none" Start="12M" Length="2M" SelectFile=""/>
+<Part Sel="0" PartitionName="baseparam" FlashType="emmc" FileSystem="none" Start="14M" Length="8M" SelectFile=""/>
+<Part Sel="0" PartitionName="pqparam" FlashType="emmc" FileSystem="none" Start="22M" Length="8M" SelectFile=""/>
+<Part Sel="0" PartitionName="logo" FlashType="emmc" FileSystem="none" Start="30M" Length="20M" SelectFile=""/>
+<Part Sel="0" PartitionName="logobak" FlashType="emmc" FileSystem="none" Start="50M" Length="20M" SelectFile=""/>
+<Part Sel="0" PartitionName="fastplay" FlashType="emmc" FileSystem="none" Start="70M" Length="40M" SelectFile=""/>
+<Part Sel="0" PartitionName="fastplaybak" FlashType="emmc" FileSystem="none" Start="110M" Length="40M" SelectFile=""/>
+<Part Sel="0" PartitionName="kernel" FlashType="emmc" FileSystem="none" Start="150M" Length="40M" SelectFile=""/>
+<Part Sel="0" PartitionName="misc" FlashType="emmc" FileSystem="none" Start="190M" Length="20M" SelectFile=""/>
+<Part Sel="0" PartitionName="qbboot" FlashType="emmc" FileSystem="none" Start="210M" Length="1M" SelectFile=""/>
+<Part Sel="0" PartitionName="qbdata" FlashType="emmc" FileSystem="none" Start="211M" Length="300M" SelectFile=""/>
+<Part Sel="0" PartitionName="trustedcore" FlashType="emmc" FileSystem="none" Start="511M" Length="40M" SelectFile=""/>
+<Part Sel="0" PartitionName="system" FlashType="emmc" FileSystem="none" Start="551M" Length="800M" SelectFile=""/>
+<Part Sel="0" PartitionName="cache" FlashType="emmc" FileSystem="none" Start="1351M" Length="800M" SelectFile=""/>
+<Part Sel="0" PartitionName="otapackage" FlashType="emmc" FileSystem="none" Start="2151M" Length="600M" SelectFile=""/>
+<Part Sel="0" PartitionName="private" FlashType="emmc" FileSystem="none" Start="2751M" Length="10M" SelectFile=""/>
+<Part Sel="0" PartitionName="properties" FlashType="emmc" FileSystem="none" Start="2761M" Length="1M" SelectFile=""/>
+<Part Sel="0" PartitionName="userdata" FlashType="emmc" FileSystem="none" Start="2762M" Length="-" SelectFile=""/>
+</Partition_Info>

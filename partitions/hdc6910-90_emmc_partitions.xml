@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="GB2312" ?>
+<Partition_Info ProgrammerFile="">
+<Part Sel="1" PartitionName="fastboot" FlashType="emmc" FileSystem="none" Start="0" Length="1M" SelectFile="fastboot.img"/>
+<Part Sel="1" PartitionName="bootargs" FlashType="emmc" FileSystem="none" Start="1M" Length="1M" SelectFile="bootargs.img"/>
+<Part Sel="1" PartitionName="properties" FlashType="emmc" FileSystem="none" Start="2M" Length="2M" SelectFile="properties.img"/>
+<Part Sel="1" PartitionName="loader" FlashType="emmc" FileSystem="none" Start="4M" Length="16M" SelectFile="loader.img"/>
+<Part Sel="1" PartitionName="loaderdb" FlashType="emmc" FileSystem="none" Start="20M" Length="2M" SelectFile="loaderdb.img"/>
+<Part Sel="1" PartitionName="recovery" FlashType="emmc" FileSystem="none" Start="22M" Length="24M" SelectFile="recovery.img"/>
+<Part Sel="1" PartitionName="baseparam" FlashType="emmc" FileSystem="none" Start="46M" Length="4M" SelectFile="baseparam.img"/>
+<Part Sel="1" PartitionName="pqparam" FlashType="emmc" FileSystem="none" Start="50M" Length="8M" SelectFile="pqparam.img"/>
+<Part Sel="1" PartitionName="logo" FlashType="emmc" FileSystem="none" Start="58M" Length="20M" SelectFile="logo.img"/>
+<Part Sel="1" PartitionName="fastplay" FlashType="emmc" FileSystem="none" Start="78M" Length="40M" SelectFile="fastplay.img"/>
+<Part Sel="1" PartitionName="misc" FlashType="emmc" FileSystem="none" Start="118M" Length="4M" SelectFile="misc.img"/>
+<Part Sel="1" PartitionName="eeprom" FlashType="emmc" FileSystem="none" Start="122M" Length="8M" SelectFile="eeprom.img"/>
+<Part Sel="1" PartitionName="private" FlashType="emmc" FileSystem="none" Start="130M" Length="8M" SelectFile="private.img"/>
+<Part Sel="1" PartitionName="factory" FlashType="emmc" FileSystem="none" Start="138M" Length="32M" SelectFile="factory.img"/>
+<Part Sel="1" PartitionName="kernel" FlashType="emmc" FileSystem="none" Start="170M" Length="40M" SelectFile="kernel.img"/>
+<Part Sel="1" PartitionName="system" FlashType="emmc" FileSystem="none" Start="210M" Length="800M" SelectFile="system.img"/>
+<Part Sel="1" PartitionName="otapackage" FlashType="emmc" FileSystem="none" Start="1010M" Length="600M" SelectFile="otapackage.img"/>
+<Part Sel="1" PartitionName="cache" FlashType="emmc" FileSystem="none" Start="1610M" Length="256M" SelectFile="cache.img"/>
+<Part Sel="1" PartitionName="userdata" FlashType="emmc" FileSystem="none" Start="1866M" Length="4096M" SelectFile="userdata.img"/>
+<Part Sel="1" PartitionName="protect" FlashType="emmc" FileSystem="none" Start="5962M" Length="-" SelectFile="protect.img"/>
+</Partition_Info>
