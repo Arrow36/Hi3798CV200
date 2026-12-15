@@ -145,9 +145,9 @@ Android 5.1 出厂证书库缺少 Let's Encrypt (`ISRG Root X1/X2`)、Google Tru
 ## 七、参考资料与工具
 
 ### 论坛帖子（ZNDS 智能电视网 `HDC6910-90` 讨论）
-- [HDC6910-90 讨论与刷机参考（tid=1263969）](https://www.znds.com/forum.php?mod=viewthread&tid=1263969&extra=&highlight=hdc6910%2B90&page=1)
-- [HDC6910-90 讨论与刷机参考（tid=1258538）](https://www.znds.com/forum.php?mod=viewthread&tid=1258538&highlight=hdc6910%2B90)
-- [HDC6910-90 讨论与刷机参考（tid=1238804）](https://www.znds.com/forum.php?mod=viewthread&tid=1238804&extra=&highlight=hdc6910%2B90&page=3)
+- [江苏有线HDC6910_90大甲鱼hi3798cv200刷海美迪7系统开放root权限（ZNDS）](https://www.znds.com/forum.php?mod=viewthread&tid=1263969&extra=&highlight=hdc6910%2B90&page=1)
+- [江苏有线HDC6910_90大甲鱼hi3798cv200刷海美迪7系统（ZNDS）](https://www.znds.com/forum.php?mod=viewthread&tid=1258538&highlight=hdc6910%2B90)
+- [求江苏银河电子江苏有线HDC6910 90 固件包（第3页，ZNDS）](https://www.znds.com/forum.php?mod=viewthread&tid=1238804&extra=&highlight=hdc6910%2B90&page=3)
 
 ### 使用与对照过的工具 / 固件包（本仓库不托管第三方大文件）
 - **海思 HiTool / HiBurn 烧录工具**（如麒麟刷机网打包版 `HiTool.exe`）：用于 `HDC6910-90` 等锁死 `Ctrl+C` 机型的串口 + 网口 eMMC 回读与烧写。
