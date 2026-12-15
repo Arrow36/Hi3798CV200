@@ -139,3 +139,22 @@ Android 5.1 出厂证书库缺少 Let's Encrypt (`ISRG Root X1/X2`)、Google Tru
         ├── backup_emmc_fast_nc.py     # 11.3 MB/s 整盘高速备份脚本
         └── gen_android5_cacerts.py    # 2026 Mozilla 根证书库打包脚本
 ```
+
+---
+
+## 七、参考资料与工具
+
+### 论坛帖子（ZNDS 智能电视网 `HDC6910-90` 讨论）
+- [HDC6910-90 讨论与刷机参考（tid=1263969）](https://www.znds.com/forum.php?mod=viewthread&tid=1263969&extra=&highlight=hdc6910%2B90&page=1)
+- [HDC6910-90 讨论与刷机参考（tid=1258538）](https://www.znds.com/forum.php?mod=viewthread&tid=1258538&highlight=hdc6910%2B90)
+- [HDC6910-90 讨论与刷机参考（tid=1238804）](https://www.znds.com/forum.php?mod=viewthread&tid=1238804&extra=&highlight=hdc6910%2B90&page=3)
+
+### 使用与对照过的工具 / 固件包（本仓库不托管第三方大文件）
+- **海思 HiTool / HiBurn 烧录工具**（如麒麟刷机网打包版 `HiTool.exe`）：用于 `HDC6910-90` 等锁死 `Ctrl+C` 机型的串口 + 网口 eMMC 回读与烧写。
+- **避坑对照包**：`海思HI3798MV200_带root权限_广电及其他三网遥控兼容_安卓9当贝纯净版线刷烧录包` —— 实测为 `Hi3798MV200` 芯片包，且 `build.prop` 实为 `ro.build.version.sdk=24`（Android 7.0）伪装 `9.0`，**严禁刷入 `Hi3798CV200`**，仅作芯片差异与分区结构对照参考。
+
+### 相关开源项目
+- [HiSilicon-Development/Hi3798Cv200](https://github.com/HiSilicon-Development/Hi3798Cv200)：Hi3798CV200 主线 64 位 Linux 6.18.y + TF-A BL31 + Debian 12/13 开源移植
+- [art567/mt7601usta](https://github.com/art567/mt7601usta) · [leandrotsampa/hisilicon-kernel3](https://github.com/leandrotsampa/hisilicon-kernel3)：MT7601U 驱动源码与海思 `3.18.24` 内核参考树
+- [Arrow36/lite-tv-live](https://github.com/Arrow36/lite-tv-live)：适配老旧盒子的轻量 M3U 直播播放器（FFmpeg 软解 + EBU R128 响度均衡）
+- [FongMi/TV](https://github.com/FongMi/TV)：开源 TV 点播框架（`v4.0.7` / `f08d0740b` 为最后原生支持 `minSdk 21` 提交）
